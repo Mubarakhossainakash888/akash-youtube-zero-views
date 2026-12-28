@@ -1,0 +1,27 @@
+{
+  "name": "akash-youtube-zero-views",
+  "version": "1.0.0",
+  "private": true,
+  "description": "YouTube Video-তে Zero Views কেন? সমস্যা সমাধান A-Z | Bangla Tutorial (Remotion)",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "studio": "remotion studio src/index.ts",
+    "test:render": "remotion render src/index.ts YouTubeZeroViews out/test-300.mp4 --frames=0-299 --codec=h264 --crf=20 --concurrency=2",
+    "render": "remotion render src/index.ts YouTubeZeroViews out/youtube-zero-views.mp4 --codec=h264 --crf=19 --concurrency=2",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "latest",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.7.2"
+  },
+  "allowScripts": {
+    "esbuild@0.25.0": true
+  }
+}
